@@ -40,13 +40,23 @@
     }
     feedback.textContent = "Enviando sua solicitação...";
 
-    var endpoint = form.getAttribute("data-ajax-action") || "https://formsubmit.co/ajax/contato@ideia.log.br";
+    var endpoint = form.getAttribute("data-ajax-action") || "https://api.web3forms.com/submit";
     var formData = new FormData(form);
+    var payload = {};
+    formData.forEach(function (value, key) {
+      payload[key] = value;
+    });
+    if (typeof payload.botcheck === "undefined") {
+      payload.botcheck = false;
+    }
 
     fetch(endpoint, {
       method: "POST",
-      headers: { Accept: "application/json" },
-      body: formData
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json"
+      },
+      body: JSON.stringify(payload)
     })
       .then(function (response) {
         if (!response.ok) throw new Error("HTTP " + response.status);
