@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>InfraTrânsito | Multas e prazos para assessorias de trânsito</title>
+  <meta name="description" content="Acompanhe CNH e placa dos clientes, receba alerta de nova multa e controle o prazo de defesa na Defesa Prévia, na JARI e no CETRAN. Peça uma demonstração.">
+  <meta property="og:title" content="InfraTrânsito | Multas e prazos para assessorias de trânsito">
+  <meta property="og:description" content="Acompanhe CNH e placa dos clientes, receba alerta de nova multa e controle o prazo de defesa na Defesa Prévia, na JARI e no CETRAN. Peça uma demonstração.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://infratransito.com/">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="InfraTrânsito">
+  <meta property="og:image" content="https://infratransito.com/assets/og-infratransito.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://infratransito.com/">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://infratransito.com/#organizacao",
+        "name": "InfraTrânsito",
+        "legalName": "ID&IA Log",
+        "url": "https://infratransito.com/",
+        "email": "contato@ideia.log.br",
+        "taxID": "61.807.464/0001-07",
+        "logo": "https://infratransito.com/assets/Infratransito%20completo1.png",
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "ID&IA Log",
+          "taxID": "61.807.464/0001-07",
+          "email": "contato@ideia.log.br"
+        }
+      },
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://infratransito.com/#negocio",
+        "name": "InfraTrânsito",
+        "legalName": "ID&IA Log",
+        "url": "https://infratransito.com/",
+        "email": "contato@ideia.log.br",
+        "taxID": "61.807.464/0001-07",
+        "image": "https://infratransito.com/assets/og-infratransito.png",
+        "parentOrganization": { "@id": "https://infratransito.com/#organizacao" },
+        "areaServed": "BR"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://infratransito.com/#software",
+        "name": "InfraTrânsito",
+        "url": "https://infratransito.com/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "pt-BR",
+        "description": "Sistema para assessorias de trânsito e advogados de Direito de Trânsito acompanharem CNH e placa dos clientes, receberem alerta de nova infração e controlarem prazos de defesa nas instâncias administrativas.",
+        "publisher": { "@id": "https://infratransito.com/#organizacao" },
+        "audience": {
+          "@type": "BusinessAudience",
+          "audienceType": "Assessorias de trânsito e advogados de Direito de Trânsito"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://infratransito.com/#duvidas",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Como funciona o acompanhamento?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O escritório cadastra a CNH e as placas com RENAVAM dos clientes e define de quanto em quanto tempo quer consultar. Quando aparece uma infração nova, o aviso fica no painel. Dali a equipe acompanha o prazo de defesa e o andamento do processo administrativo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quais instâncias o acompanhamento cobre?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As três instâncias administrativas: Defesa Prévia, JARI e CETRAN. Em cada uma, a equipe vê o prazo e se o resultado foi deferido ou indeferido. A etapa judicial só começa depois que a via administrativa se esgota, e ela fica fora deste acompanhamento."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Por que automatizar em vez de consultar manualmente?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Na conferência manual, alguém abre cliente por cliente para ver se surgiu multa. Com muitos clientes, essa rotina toma tempo e uma infração pode aparecer tarde, perto do fim do prazo de defesa. A consulta automática faz essa varredura na frequência definida pelo escritório e deixa o aviso no painel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como fica a segurança e a LGPD?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CNH, placa e dados de infração são dados pessoais. O acesso às bases oficiais depende de autorização prévia e de regras de consentimento, e esse caminho ainda está em homologação. Na demonstração, explicamos como o escritório entra, quem vê cada informação e como os dados dos clientes são tratados."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como participar do pré-lançamento?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Preencha o formulário desta página ou escreva para contato@ideia.log.br pedindo demonstração ou entrada na lista de lançamento. O valor ainda está em definição, porque depende do custo real de cada consulta. Por isso esta página não traz tabela de preços."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O InfraTrânsito serve para motorista pessoa física recorrer da própria multa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. O InfraTrânsito é uma plataforma feita para assessorias de trânsito e advogados de Direito de Trânsito que administram a carteira de CNH, placas e prazos de vários clientes ao mesmo tempo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual a diferença entre o InfraTrânsito e um sistema de gestão de frotas?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sistemas de frota focam em controlar caminhões, motoristas contratados e custos internos de transporte. O InfraTrânsito foca na rotina de quem defende clientes na esfera administrativa, acompanhando alertas de novas autuações e prazos da Defesa Prévia, da JARI e do CETRAN."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "As consultas automáticas no Serpro, no Detran-RS e no e-Frotas já estão ativas?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As integrações com bases oficiais, incluindo o caminho oficial da Consulta Online Senatran do Serpro, estão em desenvolvimento e homologação. O acesso inicial está sendo liberado gradualmente pela lista de pré-lançamento."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O InfraTrânsito substitui o advogado ou gera teses jurídicas prontas?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. A plataforma organiza a operação, os alertas de autuações e o controle de prazos das 3 instâncias administrativas. Toda análise jurídica e estratégia de defesa continua sob responsabilidade do profissional ou da assessoria."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como funciona o acompanhamento das 3 instâncias administrativas no painel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Para cada autuação acompanhada, a equipe registra prazos, acompanha o resultado (deferido ou indeferido) e controla a passagem da 1ª instância (Defesa Prévia) para a 2ª (JARI) e a 3ª (CETRAN), mantendo o histórico do cliente centralizado."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Por que não é seguro consultar a CNH do cliente usando a senha pessoal dele no gov.br?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O acesso gov.br é pessoal e intransferível. Compartilhar senhas expõe dados sensíveis do titular e gera risco frente à LGPD, além de sofrer bloqueios nos portais estaduais. Por isso o InfraTrânsito trabalha no caminho oficial com consentimento estruturado."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#topo" aria-label="InfraTrânsito, início">
+        <img src="assets/Infratransito%20completo1.png" width="1764" height="563" alt="InfraTrânsito, gestão inteligente de infrações">
+      </a>
+      <nav class="nav" aria-label="Seções da página">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#instancias">3 Instâncias</a>
+        <a href="#para-quem">Para quem é</a>
+        <a href="/guias/">Guias</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="btn btn-primary header-cta" href="#demonstracao">Solicitar demonstração</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-mobile">Menu</button>
+    </div>
+    <nav class="nav-mobile" id="menu-mobile" hidden aria-label="Seções da página no celular">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#instancias">3 Instâncias</a>
+      <a href="#para-quem">Para quem é</a>
+      <a href="/guias/">Guias</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a class="btn btn-primary" href="#demonstracao">Solicitar demonstração</a>
+    </nav>
+  </header>
+
+  <main id="topo">
+    <section class="hero" aria-labelledby="titulo-principal">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Para assessorias de trânsito e advogados de Direito de Trânsito</p>
+          <h1 id="titulo-principal">Quantos prazos de defesa passam enquanto a equipe confere CNH e placa na mão?</h1>
+          <p class="lead">O InfraTrânsito consulta CNH e placa com RENAVAM na frequência que o escritório define, avisa no painel quando surge uma infração nova e acompanha o prazo de defesa até a Defesa Prévia, a JARI e o CETRAN.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#demonstracao">Entrar na lista de lançamento</a>
+            <a class="btn btn-ghost" href="#como-funciona">Ver como funciona</a>
+          </div>
+          <p class="hero-note">Pré-lançamento. A demonstração mostra o fluxo antes da abertura ao público.</p>
+        </div>
+
+        <figure class="mock" aria-labelledby="mock-label">
+          <figcaption id="mock-label">Visualização ilustrativa do painel</figcaption>
+          <div class="mock-window">
+            <div class="mock-top">
+              <img src="assets/Infratransito%20icone.png" width="957" height="834" alt="">
+              <div>
+                <strong>Painel de monitoramento</strong>
+                <span>Exemplo de tela, sem dados reais</span>
+              </div>
+            </div>
+            <div class="mock-stats">
+              <div>
+                <span>CNH monitoradas</span>
+                <strong>Lista do escritório</strong>
+              </div>
+              <div>
+                <span>Placas e RENAVAM</span>
+                <strong>Lista do escritório</strong>
+              </div>
+              <div class="stat-alert">
+                <span>Nova multa</span>
+                <strong>Alerta no painel</strong>
+              </div>
+            </div>
+            <ul class="mock-list">
+              <li>
+                <div>
+                  <strong>CNH de exemplo</strong>
+                  <span>Consulta na frequência do escritório</span>
+                </div>
+                <em class="pill pill-alert">Nova infração</em>
+              </li>
+              <li>
+                <div>
+                  <strong>Placa de exemplo</strong>
+                  <span>Prazo de defesa em acompanhamento</span>
+                </div>
+                <em class="pill pill-prazo">Prazo aberto</em>
+              </li>
+              <li>
+                <div>
+                  <strong>Processo de exemplo</strong>
+                  <span>Resultado: aguardando análise</span>
+                </div>
+                <em class="pill">Defesa Prévia</em>
+              </li>
+            </ul>
+            <div class="mock-steps" aria-hidden="true">
+              <span class="on">1ª Defesa Prévia</span>
+              <span>2ª JARI</span>
+              <span>3ª CETRAN</span>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="dor" aria-labelledby="titulo-dor">
+      <div class="wrap">
+        <p class="eyebrow">O dia a dia do escritório</p>
+        <h2 id="titulo-dor">A conferência manual cobra tempo e deixa prazo passar</h2>
+        <div class="compare">
+          <article class="card">
+            <h3>Quando tudo é conferido na mão</h3>
+            <ul class="plain-list">
+              <li>Alguém abre cliente por cliente para ver se surgiu multa na CNH ou na placa.</li>
+              <li>A infração nova pode ser vista tarde, já perto do fim do prazo de defesa.</li>
+              <li>Prazo, protocolo e resultado ficam espalhados entre planilha, pasta e agenda.</li>
+              <li>Fica difícil saber se o processo está na Defesa Prévia, na JARI ou no CETRAN, e se foi deferido ou indeferido.</li>
+            </ul>
+          </article>
+          <article class="card card-accent">
+            <h3>Com o acompanhamento no painel</h3>
+            <ul class="plain-list">
+              <li>CNH e placa com RENAVAM entram na consulta automática, na frequência definida pelo escritório.</li>
+              <li>A nova infração aparece como alerta no painel, sem depender da próxima rodada manual.</li>
+              <li>O prazo de defesa fica junto do processo, com o resultado quando ele sai.</li>
+              <li>A equipe vê em qual das três instâncias administrativas o caso está.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="como-funciona" aria-labelledby="titulo-como">
+      <div class="wrap">
+        <p class="eyebrow">Como funciona na prática</p>
+        <h2 id="titulo-como">Três passos, do cadastro ao prazo de defesa</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h3>Cadastro de CNH e placas</h3>
+            <p>O escritório registra a CNH e as placas com RENAVAM dos clientes que quer acompanhar.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3>Monitoramento automático e alertas</h3>
+            <p>A consulta roda na frequência escolhida. Se surgir infração nova, o alerta fica no painel.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3>Controle de prazos e instâncias</h3>
+            <p>A equipe acompanha o prazo de defesa, o resultado e a passagem pela Defesa Prévia, pela JARI e pelo CETRAN.</p>
+          </li>
+        </ol>
+        <p class="source-note">A consulta às bases oficiais ainda está em homologação.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="instancias" aria-labelledby="titulo-instancias">
+      <div class="wrap">
+        <p class="eyebrow">Processo administrativo</p>
+        <h2 id="titulo-instancias">Acompanhamento das 3 instâncias administrativas</h2>
+        <p class="section-lead">Cada multa segue uma ordem. Primeiro a Defesa Prévia, depois a JARI e, por último, o CETRAN. Em cada etapa, o escritório precisa do prazo e do resultado.</p>
+        <ol class="instances">
+          <li>
+            <span class="inst-kicker">1ª instância</span>
+            <h3>Defesa Prévia</h3>
+            <p>É a primeira defesa administrativa. O painel acompanha o prazo e registra se o resultado foi deferido ou indeferido.</p>
+          </li>
+          <li>
+            <span class="inst-kicker">2ª instância</span>
+            <h3>JARI</h3>
+            <p>Se a defesa anterior não resolver, o recurso segue para a JARI. O acompanhamento continua no mesmo processo, com prazo e resultado.</p>
+          </li>
+          <li>
+            <span class="inst-kicker">3ª instância</span>
+            <h3>CETRAN</h3>
+            <p>É a última instância administrativa. Depois dela, a via administrativa se esgota.</p>
+          </li>
+        </ol>
+        <p class="after-note">A etapa judicial só começa depois que o caminho administrativo termina. O InfraTrânsito organiza o ciclo da multa até esse processo administrativo. Não emite parecer jurídico e não promete resultado de defesa.</p>
+      </div>
+    </section>
+
+    <section class="section" id="para-quem" aria-labelledby="titulo-quem">
+      <div class="wrap">
+        <p class="eyebrow">Para quem foi feito</p>
+        <h2 id="titulo-quem">Feito para quem vive de recurso e de prazo</h2>
+        <div class="audience">
+          <article class="card">
+            <img class="support-icon" src="assets/Infratransito%20icone.png" width="957" height="834" alt="">
+            <h3>Assessorias de trânsito</h3>
+            <p>Para a assessoria que atende muitos clientes e hoje confere CNH e placa um a um. O painel junta o aviso de multa nova, o prazo de defesa e a instância em que o processo está.</p>
+          </article>
+          <article class="card">
+            <img class="support-icon" src="assets/Infratransito%20icone.png" width="957" height="834" alt="">
+            <h3>Advogados de Direito de Trânsito</h3>
+            <p>Para o escritório que conduz Defesa Prévia, recurso à JARI e recurso ao CETRAN e precisa ver, antes do prazo acabar, o que entrou e o que foi deferido ou indeferido.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="duvidas" aria-labelledby="titulo-faq">
+      <div class="wrap narrow">
+        <p class="eyebrow">Dúvidas</p>
+        <h2 id="titulo-faq">Perguntas de quem acompanha multa e recurso</h2>
+        <div class="faq">
+          <details>
+            <summary>Como funciona o acompanhamento?</summary>
+            <p>O escritório cadastra a CNH e as placas com RENAVAM dos clientes e define de quanto em quanto tempo quer consultar. Quando aparece uma infração nova, o aviso fica no painel. Dali a equipe acompanha o prazo de defesa e o andamento do processo administrativo.</p>
+          </details>
+          <details>
+            <summary>Quais instâncias o acompanhamento cobre?</summary>
+            <p>As três instâncias administrativas: Defesa Prévia, JARI e CETRAN. Em cada uma, a equipe vê o prazo e se o resultado foi deferido ou indeferido. A etapa judicial só começa depois que a via administrativa se esgota, e ela fica fora deste acompanhamento.</p>
+          </details>
+          <details>
+            <summary>Por que automatizar em vez de consultar manualmente?</summary>
+            <p>Na conferência manual, alguém abre cliente por cliente para ver se surgiu multa. Com muitos clientes, essa rotina toma tempo e uma infração pode aparecer tarde, perto do fim do prazo de defesa. A consulta automática faz essa varredura na frequência definida pelo escritório e deixa o aviso no painel.</p>
+          </details>
+          <details>
+            <summary>Como fica a segurança e a LGPD?</summary>
+            <p>CNH, placa e dados de infração são dados pessoais. O acesso às bases oficiais depende de autorização prévia e de regras de consentimento, e esse caminho ainda está em homologação. Na demonstração, explicamos como o escritório entra, quem vê cada informação e como os dados dos clientes são tratados.</p>
+          </details>
+          <details>
+            <summary>O InfraTrânsito serve para motorista pessoa física recorrer da própria multa?</summary>
+            <p>Não. O InfraTrânsito é uma plataforma feita para assessorias de trânsito e advogados de Direito de Trânsito que administram a carteira de CNH, placas e prazos de vários clientes ao mesmo tempo.</p>
+          </details>
+          <details>
+            <summary>Qual a diferença entre o InfraTrânsito e um sistema de gestão de frotas?</summary>
+            <p>Sistemas de frota focam em controlar caminhões, motoristas contratados e custos internos de transporte. O InfraTrânsito foca na rotina de quem defende clientes na esfera administrativa, acompanhando alertas de novas autuações e prazos da Defesa Prévia, da JARI e do CETRAN.</p>
+          </details>
+          <details>
+            <summary>As consultas automáticas no Serpro, no Detran-RS e no e-Frotas já estão ativas?</summary>
+            <p>As integrações com bases oficiais, incluindo o caminho oficial da Consulta Online Senatran do Serpro, estão em desenvolvimento e homologação. O acesso inicial está sendo liberado gradualmente pela lista de pré-lançamento.</p>
+          </details>
+          <details>
+            <summary>O InfraTrânsito substitui o advogado ou gera teses jurídicas prontas?</summary>
+            <p>Não. A plataforma organiza a operação, os alertas de autuações e o controle de prazos das 3 instâncias administrativas. Toda análise jurídica e estratégia de defesa continua sob responsabilidade do profissional ou da assessoria.</p>
+          </details>
+          <details>
+            <summary>Como funciona o acompanhamento das 3 instâncias administrativas no painel?</summary>
+            <p>Para cada autuação acompanhada, a equipe registra prazos, acompanha o resultado (deferido ou indeferido) e controla a passagem da 1ª instância (Defesa Prévia) para a 2ª (JARI) e a 3ª (CETRAN), mantendo o histórico do cliente centralizado.</p>
+          </details>
+          <details>
+            <summary>Por que não é seguro consultar a CNH do cliente usando a senha pessoal dele no gov.br?</summary>
+            <p>O acesso gov.br é pessoal e intransferível. Compartilhar senhas expõe dados sensíveis do titular e gera risco frente à LGPD, além de sofrer bloqueios nos portais estaduais. Por isso o InfraTrânsito trabalha no caminho oficial com consentimento estruturado.</p>
+          </details>
+          <details>
+            <summary>Como participar do pré-lançamento?</summary>
+            <p>Preencha o formulário desta página ou escreva para <a href="mailto:contato@ideia.log.br">contato@ideia.log.br</a> pedindo demonstração ou entrada na lista de lançamento. O valor ainda está em definição, porque depende do custo real de cada consulta. Por isso esta página não traz tabela de preços.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section" id="demonstracao" aria-labelledby="titulo-cta">
+      <div class="wrap cta-grid">
+        <div>
+          <p class="eyebrow">Pré-lançamento</p>
+          <h2 id="titulo-cta">Quer ver o painel antes da abertura?</h2>
+          <p class="section-lead">Deixe seu contato para a lista de lançamento ou peça uma demonstração. A conversa é com a equipe da ID&amp;IA Log, responsável pelo InfraTrânsito.</p>
+          <ul class="plain-list compact">
+            <li>Mostramos o fluxo de CNH, placa, alerta e prazo.</li>
+            <li>Explicamos o acompanhamento da Defesa Prévia, da JARI e do CETRAN.</li>
+            <li>O preço será apresentado quando o custo da consulta estiver definido.</li>
+          </ul>
+        </div>
+        <form class="form" id="form-interesse" action="https://formsubmit.co/contato@ideia.log.br" data-ajax-action="https://formsubmit.co/ajax/contato@ideia.log.br" method="post" novalidate>
+          <input type="hidden" name="_subject" value="Novo contato pelo site infratransito.com">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <label class="hp-field" aria-hidden="true">Site
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off">
+          </label>
+          <h3>Lista de lançamento e demonstração</h3>
+          <label>Nome
+            <input type="text" name="nome" autocomplete="name" required>
+          </label>
+          <label>Escritório
+            <input type="text" name="escritorio" autocomplete="organization" required>
+          </label>
+          <label>Você atua como
+            <select name="perfil" required>
+              <option value="">Selecione</option>
+              <option value="assessoria">Assessoria de trânsito</option>
+              <option value="advogado">Advogado de Direito de Trânsito</option>
+            </select>
+          </label>
+          <label>E-mail
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label>O que você quer
+            <select name="interesse" required>
+              <option value="lista">Entrar na lista de lançamento</option>
+              <option value="demo">Agendar demonstração</option>
+            </select>
+          </label>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Enviar interesse</button>
+            <p class="form-privacy">Ao enviar, você concorda com a <a href="/politica-de-privacidade/">Política de Privacidade</a>.</p>
+          </div>
+          <p class="form-feedback" id="form-feedback" role="status" hidden></p>
+          <p class="form-hint">Contato direto: <a href="mailto:contato@ideia.log.br">contato@ideia.log.br</a>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid footer-grid-expanded">
+      <div>
+        <img class="footer-logo" src="assets/Infratransito%20Texto.png" width="1243" height="274" alt="InfraTrânsito, gestão inteligente de infrações">
+        <p>InfraTrânsito é um produto da ID&amp;IA Log.</p>
+        <p>CNPJ 61.807.464/0001-07</p>
+        <p><a href="mailto:contato@ideia.log.br">contato@ideia.log.br</a></p>
+      </div>
+      <nav class="footer-col" aria-label="Rodapé">
+        <p class="footer-title">Início</p>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#instancias">3 Instâncias</a>
+        <a href="#para-quem">Para quem é</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#demonstracao">Demonstração</a>
+      </nav>
+      <nav class="footer-col" aria-label="Soluções">
+        <p class="footer-title">Soluções</p>
+        <a href="/monitoramento-de-multas/">Monitoramento de multas</a>
+        <a href="/monitoramento-de-cnh/">Monitoramento de CNH</a>
+        <a href="/controle-de-prazos-administrativos/">Controle de prazos administrativos</a>
+        <a href="/para-advogados-de-transito/">Para advogados de trânsito</a>
+      </nav>
+      <nav class="footer-col" aria-label="Guias práticos">
+        <p class="footer-title">Guias práticos</p>
+        <a href="/guias/">Todos os guias</a>
+        <a href="/guias/consultar-cnh-de-terceiros-lgpd/">Consultar CNH de terceiros e LGPD</a>
+        <a href="/guias/controle-prazos-defesa-previa-jari-cetran/">Prazos de Defesa Prévia, JARI e CETRAN</a>
+        <a href="/guias/api-senatran-serpro-assessorias/">API Consulta Online Senatran do Serpro</a>
+        <a href="/guias/sair-da-planilha-assessoria-transito/">7 sinais de que a planilha já trava a assessoria</a>
+        <a href="/guias/gestao-administrativa-escritorio-transito/">Rotina administrativa do escritório de trânsito</a>
+      </nav>
+      <div class="footer-legal">
+        <span>&copy; 2026 ID&amp;IA Log. Todos os direitos reservados.</span>
+        <a href="/politica-de-privacidade/">Política de Privacidade</a>
+        <a href="/termos-de-uso/">Termos de Uso</a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
