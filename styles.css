@@ -399,7 +399,7 @@ a.btn-ghost:focus {
 }
 .form h3 { margin-bottom: 4px; }
 .form label { display: grid; gap: 6px; font-weight: 600; font-size: 0.95rem; }
-.form input, .form select {
+.form input, .form select, .form textarea {
   font: inherit;
   font-weight: 400;
   padding: 12px 12px;
@@ -407,6 +407,10 @@ a.btn-ghost:focus {
   border: 1px solid var(--line);
   background: #fff;
   color: var(--text);
+}
+.form textarea {
+  resize: vertical;
+  min-height: 120px;
 }
 .form .btn { justify-self: start; margin-top: 4px; }
 .form-feedback {
